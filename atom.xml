@@ -10,7 +10,21 @@
   <rights>All rights reserved 2026, Bryce Woo</rights>
   <subtitle>大繁至简，极境至臻</subtitle>
   <title>Bryce的博客</title>
-  <updated>2026-09-09T09:53:04.645Z</updated>
+  <updated>2026-12-14T14:43:36.356Z</updated>
+  <entry>
+    <author>
+      <name>Bryce Woo</name>
+    </author>
+    <category term="技术人生" scheme="https://blog.chaseai.de/categories/%E6%8A%80%E6%9C%AF%E4%BA%BA%E7%94%9F/"/>
+    <category term="LLM" scheme="https://blog.chaseai.de/tags/LLM/"/>
+    <category term="文章阅读" scheme="https://blog.chaseai.de/tags/%E6%96%87%E7%AB%A0%E9%98%85%E8%AF%BB/"/>
+    <id>https://blog.chaseai.de/2026/12/14/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B0%E6%83%91%E5%BA%A6Perplexity/</id>
+    <link href="https://blog.chaseai.de/2026/12/14/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9B%B0%E6%83%91%E5%BA%A6Perplexity/"/>
+    <published>2026-12-14T14:09:09.000Z</published>
+    <summary>OpenAI 想用它给 AGI“限速”，Anthropic 却说它已失灵：从困惑度之争看预训练与 RL 的边界（本文由 AI 生成）</summary>
+    <title>大模型困惑度Perplexity</title>
+    <updated>2026-12-14T14:43:36.356Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Bryce Woo</name>
@@ -290,19 +304,5 @@
     </summary>
     <title>本地部署qwen2.5-omni</title>
     <updated>2026-05-08T09:04:22.390Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Bryce Woo</name>
-    </author>
-    <category term="技术人生" scheme="https://blog.chaseai.de/categories/%E6%8A%80%E6%9C%AF%E4%BA%BA%E7%94%9F/"/>
-    <id>https://blog.chaseai.de/2025/12/22/label-studio%E5%AF%BC%E5%85%A5%E6%A0%87%E6%B3%A8/</id>
-    <link href="https://blog.chaseai.de/2025/12/22/label-studio%E5%AF%BC%E5%85%A5%E6%A0%87%E6%B3%A8/"/>
-    <published>2025-12-22T02:52:42.000Z</published>
-    <summary>
-      <![CDATA[<h1 id="label-studio导入标注"><a href="#label-studio导入标注" class="headerlink" title="label studio导入标注"></a>label studio导入标注</h1><p>通过一个json文件，在la]]>
-    </summary>
-    <title>label-studio导入标注</title>
-    <updated>2026-05-08T09:01:50.877Z</updated>
   </entry>
 </feed>
